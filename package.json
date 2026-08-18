@@ -1,0 +1,25 @@
+{
+	"name": "pict-section-dochistory",
+	"version": "1.0.0",
+	"description": "Version history for a document tree in Pict: a timeline of versions that says who changed what and from which side, and a rendered line diff between any two of them. Host-agnostic - it reads through two callbacks and ships no transport.",
+	"main": "source/Pict-Section-DocHistory.js",
+	"files": [
+		"source"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/fable-retold/pict-section-dochistory.git"
+	},
+	"scripts": {
+		"test": "npx mocha -u tdd -R spec --exit test/*_tests.js"
+	},
+	"author": "steven velozo <steven@velozo.com>",
+	"license": "MIT",
+	"dependencies": {
+		"pict-view": "^1.0.68"
+	},
+	"devDependencies": {
+		"chai": "4.3.4",
+		"mocha": "10.2.0"
+	}
+}
