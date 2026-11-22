@@ -1,6 +1,6 @@
 {
 	"name": "pict-section-dochistory",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Version history for a document tree in Pict: a timeline of versions that says who changed what and from which side, and a rendered line diff between any two of them. Host-agnostic - it reads through two callbacks and ships no transport.",
 	"main": "source/Pict-Section-DocHistory.js",
 	"files": [
